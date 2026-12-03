@@ -103,7 +103,7 @@ const projects: Project[] = [
       "Deployed web previews per pull request on Vercel and native builds through EAS profiles, with decision records for each product choice.",
     ],
     reflection:
-      "The project is teaching me a lot about making a full release application that is available to everyone and requires a lot of backend functions to serve the client. I’m excited to work with the new framework this week.",
+      "I learned more about the organization structure of users and services for a multi-user platform. This app requires communication across four different services to function. On top of that there are multiple user types to set up in AWS and invite collaborators too.",
     kind: "Cross-platform app",
     image: "/GameTimeCapture.jpg",
     linkType: "live",
