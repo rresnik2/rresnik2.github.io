@@ -13,6 +13,8 @@ export type Project = {
   linkType?: "live" | "code"; 
   artifact?: number;
   reflection?: string;
+  // A demo video in public/, opened from the card (e.g. "/GameTimeDemo.mp4")
+  video?: string;
 };
 
 export function getProjects() {

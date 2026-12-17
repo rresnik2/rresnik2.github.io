@@ -106,16 +106,23 @@ export default function ProjectCard({ project }: { project: Project }) {
                 Lighthouse
               </p>
             ) : null}
-            {project.link ? (
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`${cta} ml-auto`}
-              >
-                {linkLabel} →
-              </a>
-            ) : null}
+            <div className="ml-auto flex items-end gap-4">
+              {project.video ? (
+                <a href={project.video} target="_blank" rel="noopener noreferrer" className={cta}>
+                  Watch demo ▶
+                </a>
+              ) : null}
+              {project.link ? (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={cta}
+                >
+                  {linkLabel} →
+                </a>
+              ) : null}
+            </div>
           </div>
         </div>
 
@@ -150,7 +157,12 @@ export default function ProjectCard({ project }: { project: Project }) {
 
           <p className="text-sm text-muted font-body">{project.technologies.join(", ")}</p>
 
-          <div className="mt-auto flex justify-end border-t border-ink/10 pt-3">
+          <div className="mt-auto flex justify-end gap-4 border-t border-ink/10 pt-3">
+            {project.video ? (
+              <a href={project.video} target="_blank" rel="noopener noreferrer" className={cta}>
+                Watch demo ▶
+              </a>
+            ) : null}
             {project.link ? (
               <a
                 href={project.link}

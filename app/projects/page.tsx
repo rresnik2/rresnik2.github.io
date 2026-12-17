@@ -111,6 +111,7 @@ const projects: Project[] = [
       "I learned more about the organization structure of users and services for a multi-user platform. This app requires communication across four different services to function. On top of that there are multiple user types to set up in AWS and invite collaborators too.",
     kind: "Cross-platform app",
     image: "/GameTimeCapture.jpg",
+    video: "/GameTimeDemo.mp4",
     linkType: "live",
     artifact: 5,
   },
